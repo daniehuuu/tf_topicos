@@ -1,0 +1,13 @@
+660 episodios completos; 220 ciclos por episodio
+reactiva ruido=0.18 gamma=0.90 gas=20.95 utilidad=22.36 precisión=0.578
+oraculo  ruido=0.18 gamma=0.90 gas=30.50 utilidad=130.27 precisión=0.853
+pomdp    ruido=0.08 gamma=0.50 gas=27.05 utilidad=69.20 precisión=0.696
+pomdp    ruido=0.08 gamma=0.90 gas=27.70 utilidad=70.40 precisión=0.714
+pomdp    ruido=0.08 gamma=0.99 gas=27.37 utilidad=74.72 precisión=0.800
+pomdp    ruido=0.18 gamma=0.50 gas=17.38 utilidad=27.75 precisión=0.592
+pomdp    ruido=0.18 gamma=0.90 gas=23.05 utilidad=33.32 precisión=0.610
+pomdp    ruido=0.18 gamma=0.99 gas=22.67 utilidad=41.25 precisión=0.708
+pomdp    ruido=0.32 gamma=0.50 gas=0.00 utilidad=-9.07 precisión=0.000
+pomdp    ruido=0.32 gamma=0.90 gas=8.95 utilidad=-9.11 precisión=0.490
+pomdp    ruido=0.32 gamma=0.99 gas=10.92 utilidad=-5.74 precisión=0.537
+Diferencias POMDP - reactiva: {'gas': {'media': 2.1, 'ic95': [0.7049, 3.4951]}, 'utilidad': {'media': 10.9528, 'ic95': [0.1589, 21.7468]}, 'perforaciones': {'media': 0.4667, 'ic95': [-0.4726, 1.4059]}, 'precision_perforacion': {'media': 0.0325, 'ic95': [-0.0094, 0.0744]}, 'energia': {'media': -20.15, 'ic95': [-49.801, 9.501]}}

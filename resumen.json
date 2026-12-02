@@ -1,0 +1,219 @@
+{
+  "episodios_por_configuracion": 60,
+  "pasos": 220,
+  "resumen": [
+    {
+      "politica": "reactiva",
+      "ruido": 0.18,
+      "gamma": 0.9,
+      "gas": 20.95,
+      "utilidad": 22.3643,
+      "perforaciones": 13.3667,
+      "exitos": 7.65,
+      "fallos": 2.3333,
+      "energia": 480.3,
+      "entropia_media": 0.6895,
+      "lecturas": 38.3,
+      "mensajes": 200.9333,
+      "precision_perforacion": 0.5778,
+      "ms_paso": 0.1162
+    },
+    {
+      "politica": "oraculo",
+      "ruido": 0.18,
+      "gamma": 0.9,
+      "gas": 30.5,
+      "utilidad": 130.272,
+      "perforaciones": 13.05,
+      "exitos": 10.8833,
+      "fallos": 2.1667,
+      "energia": 469.5167,
+      "entropia_media": null,
+      "lecturas": 0,
+      "mensajes": 214.1667,
+      "precision_perforacion": 0.8531,
+      "ms_paso": 0.0328
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.08,
+      "gamma": 0.5,
+      "gas": 27.05,
+      "utilidad": 69.1975,
+      "perforaciones": 13.9667,
+      "exitos": 9.7,
+      "fallos": 2.2333,
+      "energia": 516.5,
+      "entropia_media": 0.473,
+      "lecturas": 33.7167,
+      "mensajes": 183.9833,
+      "precision_perforacion": 0.6957,
+      "ms_paso": 0.0362
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.08,
+      "gamma": 0.9,
+      "gas": 27.7,
+      "utilidad": 70.4017,
+      "perforaciones": 14.0667,
+      "exitos": 9.8833,
+      "fallos": 2.5833,
+      "energia": 506.1667,
+      "entropia_media": 0.464,
+      "lecturas": 40.0333,
+      "mensajes": 174.45,
+      "precision_perforacion": 0.7138,
+      "ms_paso": 0.0355
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.08,
+      "gamma": 0.99,
+      "gas": 27.3667,
+      "utilidad": 74.7228,
+      "perforaciones": 12.5167,
+      "exitos": 9.7667,
+      "fallos": 2.35,
+      "energia": 473.35,
+      "entropia_media": 0.4297,
+      "lecturas": 49.7833,
+      "mensajes": 136.7333,
+      "precision_perforacion": 0.7997,
+      "ms_paso": 0.0342
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.18,
+      "gamma": 0.5,
+      "gas": 17.3833,
+      "utilidad": 27.755,
+      "perforaciones": 10.7,
+      "exitos": 6.2167,
+      "fallos": 1.9667,
+      "energia": 372.5,
+      "entropia_media": 0.638,
+      "lecturas": 23.6333,
+      "mensajes": 111.65,
+      "precision_perforacion": 0.5916,
+      "ms_paso": 0.0292
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.18,
+      "gamma": 0.9,
+      "gas": 23.05,
+      "utilidad": 33.3172,
+      "perforaciones": 13.8333,
+      "exitos": 8.25,
+      "fallos": 2.9833,
+      "energia": 460.15,
+      "entropia_media": 0.6848,
+      "lecturas": 44.75,
+      "mensajes": 145.6167,
+      "precision_perforacion": 0.6103,
+      "ms_paso": 0.0335
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.18,
+      "gamma": 0.99,
+      "gas": 22.6667,
+      "utilidad": 41.2515,
+      "perforaciones": 11.7833,
+      "exitos": 8.1833,
+      "fallos": 1.9333,
+      "energia": 445.3667,
+      "entropia_media": 0.6806,
+      "lecturas": 52.1833,
+      "mensajes": 113.2,
+      "precision_perforacion": 0.7076,
+      "ms_paso": 0.0326
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.32,
+      "gamma": 0.5,
+      "gas": 0,
+      "utilidad": -9.0747,
+      "perforaciones": 0,
+      "exitos": 0,
+      "fallos": 0,
+      "energia": 113.4333,
+      "entropia_media": null,
+      "lecturas": 0,
+      "mensajes": 0,
+      "precision_perforacion": 0.0,
+      "ms_paso": 0.0194
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.32,
+      "gamma": 0.9,
+      "gas": 8.95,
+      "utilidad": -9.1053,
+      "perforaciones": 7.15,
+      "exitos": 3.4333,
+      "fallos": 1.0833,
+      "energia": 254.5667,
+      "entropia_media": 0.8592,
+      "lecturas": 25.2667,
+      "mensajes": 46.2167,
+      "precision_perforacion": 0.4904,
+      "ms_paso": 0.0254
+    },
+    {
+      "politica": "pomdp",
+      "ruido": 0.32,
+      "gamma": 0.99,
+      "gas": 10.9167,
+      "utilidad": -5.738,
+      "perforaciones": 7.7833,
+      "exitos": 4.1,
+      "fallos": 1.4833,
+      "energia": 293.0167,
+      "entropia_media": 0.8596,
+      "lecturas": 33.8667,
+      "mensajes": 56.3667,
+      "precision_perforacion": 0.5367,
+      "ms_paso": 0.0271
+    }
+  ],
+  "diferencias_pareadas": {
+    "gas": {
+      "media": 2.1,
+      "ic95": [
+        0.7049,
+        3.4951
+      ]
+    },
+    "utilidad": {
+      "media": 10.9528,
+      "ic95": [
+        0.1589,
+        21.7468
+      ]
+    },
+    "perforaciones": {
+      "media": 0.4667,
+      "ic95": [
+        -0.4726,
+        1.4059
+      ]
+    },
+    "precision_perforacion": {
+      "media": 0.0325,
+      "ic95": [
+        -0.0094,
+        0.0744
+      ]
+    },
+    "energia": {
+      "media": -20.15,
+      "ic95": [
+        -49.801,
+        9.501
+      ]
+    }
+  }
+}
